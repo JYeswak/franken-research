@@ -1,0 +1,248 @@
+{
+  "week": "2026-W51",
+  "checked_on": "2026-12-14",
+  "query": "language:Rust pushed:>=2026-11-14 created:>=2026-06-17 stars:>=25 fork:false",
+  "rule": "candidates/README.md",
+  "search": {
+    "total_count": 3416,
+    "fetched": 300,
+    "incomplete_results": false
+  },
+  "excluded": {
+    "owner": 0,
+    "fork": 0,
+    "archived": 0,
+    "assessed": 0,
+    "already_candidate": 117
+  },
+  "checked": 40,
+  "no_signal": 26,
+  "candidates": [
+    {
+      "repo": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "stars": 6589,
+      "pushed_at": "2026-12-14T11:01:51Z",
+      "created_at": "2026-11-25T10:08:13Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": true,
+        "agent_trailers": 2,
+        "readme_statement": true
+      },
+      "signal_count": 4,
+      "score": 4.382
+    },
+    {
+      "repo": "BackplaneWorks/Backplane",
+      "url": "https://github.com/BackplaneWorks/Backplane",
+      "stars": 1452,
+      "pushed_at": "2026-12-14T10:22:02Z",
+      "created_at": "2026-09-06T18:42:20Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": true,
+        "agent_trailers": 1,
+        "readme_statement": false
+      },
+      "signal_count": 3,
+      "score": 3.316
+    },
+    {
+      "repo": "TNTcraftHIM/Piik",
+      "url": "https://github.com/TNTcraftHIM/Piik",
+      "stars": 5209,
+      "pushed_at": "2026-12-14T12:17:30Z",
+      "created_at": "2026-08-18T05:34:01Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": true,
+        "agent_trailers": 0,
+        "readme_statement": false
+      },
+      "signal_count": 2,
+      "score": 2.372
+    },
+    {
+      "repo": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "stars": 2175,
+      "pushed_at": "2026-12-10T22:21:22Z",
+      "created_at": "2026-12-06T10:15:16Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": true,
+        "agent_trailers": 0,
+        "readme_statement": false
+      },
+      "signal_count": 2,
+      "score": 2.334
+    },
+    {
+      "repo": "nvdriver/nvdriver-windows",
+      "url": "https://github.com/nvdriver/nvdriver-windows",
+      "stars": 1486,
+      "pushed_at": "2026-12-14T11:02:17Z",
+      "created_at": "2026-12-03T00:52:13Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": true,
+        "agent_trailers": 0,
+        "readme_statement": false
+      },
+      "signal_count": 2,
+      "score": 2.317
+    },
+    {
+      "repo": "mikroverk/esp32sim",
+      "url": "https://github.com/mikroverk/esp32sim",
+      "stars": 1390,
+      "pushed_at": "2026-12-13T14:35:42Z",
+      "created_at": "2026-08-25T07:51:17Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": false,
+        "agent_trailers": 12,
+        "readme_statement": false
+      },
+      "signal_count": 2,
+      "score": 2.314
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 25225,
+      "pushed_at": "2026-12-14T09:00:39Z",
+      "created_at": "2026-12-02T18:09:07Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": false,
+        "agent_trailers": 0,
+        "readme_statement": false
+      },
+      "signal_count": 1,
+      "score": 1.44
+    },
+    {
+      "repo": "libracoder/kiri",
+      "url": "https://github.com/libracoder/kiri",
+      "stars": 17850,
+      "pushed_at": "2026-12-14T09:18:05Z",
+      "created_at": "2026-11-02T16:11:30Z",
+      "signals": {
+        "agents_md": false,
+        "claude_md": false,
+        "agent_trailers": 1,
+        "readme_statement": false
+      },
+      "signal_count": 1,
+      "score": 1.425
+    },
+    {
+      "repo": "sunbird-tools/sunbird",
+      "url": "https://github.com/sunbird-tools/sunbird",
+      "stars": 1488,
+      "pushed_at": "2026-12-14T00:40:30Z",
+      "created_at": "2026-11-22T11:37:21Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": false,
+        "agent_trailers": 0,
+        "readme_statement": false
+      },
+      "signal_count": 1,
+      "score": 1.317
+    },
+    {
+      "repo": "respanai/respan-gateway",
+      "url": "https://github.com/respanai/respan-gateway",
+      "stars": 1462,
+      "pushed_at": "2026-12-14T06:56:50Z",
+      "created_at": "2026-09-25T03:58:19Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": false,
+        "agent_trailers": 0,
+        "readme_statement": false
+      },
+      "signal_count": 1,
+      "score": 1.316
+    },
+    {
+      "repo": "jazzenchen/agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "stars": 1454,
+      "pushed_at": "2026-12-14T11:44:37Z",
+      "created_at": "2026-10-22T09:27:58Z",
+      "signals": {
+        "agents_md": false,
+        "claude_md": false,
+        "agent_trailers": 23,
+        "readme_statement": false
+      },
+      "signal_count": 1,
+      "score": 1.316
+    },
+    {
+      "repo": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "stars": 1441,
+      "pushed_at": "2026-12-14T01:25:53Z",
+      "created_at": "2026-12-03T19:33:16Z",
+      "signals": {
+        "agents_md": false,
+        "claude_md": false,
+        "agent_trailers": 11,
+        "readme_statement": false
+      },
+      "signal_count": 1,
+      "score": 1.316
+    },
+    {
+      "repo": "IPedrax/BIMCraft",
+      "url": "https://github.com/IPedrax/BIMCraft",
+      "stars": 1407,
+      "pushed_at": "2026-12-14T11:53:44Z",
+      "created_at": "2026-10-15T13:51:18Z",
+      "signals": {
+        "agents_md": false,
+        "claude_md": true,
+        "agent_trailers": 0,
+        "readme_statement": false
+      },
+      "signal_count": 1,
+      "score": 1.315
+    },
+    {
+      "repo": "miuuyy/Octopus-SI-OS",
+      "url": "https://github.com/miuuyy/Octopus-SI-OS",
+      "stars": 1402,
+      "pushed_at": "2026-12-13T22:33:04Z",
+      "created_at": "2026-10-09T08:28:38Z",
+      "signals": {
+        "agents_md": true,
+        "claude_md": false,
+        "agent_trailers": 0,
+        "readme_statement": false
+      },
+      "signal_count": 1,
+      "score": 1.315
+    }
+  ],
+  "listed": [
+    "rokartur/rscode",
+    "BackplaneWorks/Backplane",
+    "TNTcraftHIM/Piik",
+    "QwinkleTee/fastsh",
+    "nvdriver/nvdriver-windows",
+    "mikroverk/esp32sim",
+    "wrong-nebula/sculta",
+    "libracoder/kiri",
+    "sunbird-tools/sunbird",
+    "respanai/respan-gateway",
+    "jazzenchen/agent-hud-open",
+    "EL4CTEO/rust-blender-mcp",
+    "IPedrax/BIMCraft",
+    "miuuyy/Octopus-SI-OS"
+  ]
+}
